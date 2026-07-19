@@ -1,13 +1,16 @@
 .main-header-section {
     background-color: #2e2f42;
+    padding: 188px 0;
 }
 
 .main-header {
+     max-width: 496px;
     font-size: 56px;
     line-height: 1.07;
     letter-spacing: 0.02em;
     text-align: center;
     color: #fff;
+    margin: 0 auto;
 }
 
 .button-primary {
@@ -20,6 +23,12 @@
     color: #ffffff;
     cursor: pointer;
     border: none;
+    margin: 48px auto 0;
+    display: block;
+        min-width: 169px;
+        height: 56px;
+        border: none;
+        border-radius: 4px;
 }
 
 .button-primary:hover,
