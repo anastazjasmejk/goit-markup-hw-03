@@ -1,6 +1,6 @@
 .portfolio-section {
-    padding-top: 60px;
-        padding-bottom: 60px;
+    padding-top: 120px;
+        padding-bottom: 120px;
 }
 
 .section-title-portfolio {
@@ -10,38 +10,35 @@
     letter-spacing: 0.02em;
     text-transform: capitalize;
     color: #2e2f42;
-    margin-bottom: 40px;
+    margin-bottom: 72px;
 }
 .portfolio-list {
     display: flex;
     flex-wrap: wrap;
-    gap: 30px 20px;
+    gap: 48px 24px;
     list-style: none;
     padding: 0;
     margin: 0;
-    justify-content: center;
     
 }
-
 .list-section-portfolio {
-    flex: 1 1 calc((100% - 40px) / 3);
-    box-sizing: border-box;
-    max-width: 360px;
+    width: calc((100% - 48px) / 3);
 }
 
 .portfolio-card {
-    padding: 20px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
     box-sizing: border-box;
+}
+
+.portfolio-content {
+    padding: 32px 16px;
+    border: 1px solid #e7e9fc;
+    border-top: none;
 }
 
 .portfolio-card img {
     display: block;
     width: 100%;
     height: auto;
-    border-radius: 4px;
-    margin-bottom: 20px;
 }
 
 .heading-portfolio {
