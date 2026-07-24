@@ -22,7 +22,6 @@
 .nav {
     display: flex;
     align-items: center;
-    margin-right: auto;
 }
 
 .nav-list {
@@ -51,6 +50,7 @@
 
 .contact-info {
     font-style: normal;
+    margin-left: auto;
 }
 
 .contact-list {
